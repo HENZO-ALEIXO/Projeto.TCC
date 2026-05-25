@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguagens em Alta 2024 | DS Expo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 Linguagens em Alta 2024</h1>
+        <p>As tecnologias mais requisitadas no mercado de desenvolvimento</p>
+    </header>
+
+    <div class="container">
+        <!-- FILTROS -->
+        <div class="filtros">
+            <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+            <button class="filtro-btn" data-categoria="web">Web</button>
+            <button class="filtro-btn" data-categoria="mobile">Mobile</button>
+            <button class="filtro-btn" data-categoria="backend">Backend</button>
+            <button class="filtro-btn" data-categoria="data">Data Science</button>
+            <button class="filtro-btn" data-categoria="sistemas">Sistemas</button>
+        </div>
+
+        <!-- GRADE DE LINGUAGENS -->
+        <div id="linguagensContainer" class="linguagens-grid">
+            <!-- Cards serão inseridos via JavaScript -->
+        </div>
+
+        <!-- SEÇÃO INFORMATIVA -->
+        <section class="info-section">
+            <h2>📊 Tendências do Mercado</h2>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalLinguagens">0</div>
+                    <div class="stat-label">Linguagens em Alta</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="mediaSalarial">R$ 0</div>
+                    <div class="stat-label">Média Salarial (Júnior)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="vagasDisponiveis">0</div>
+                    <div class="stat-label">Vagas (últimos 30 dias)</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- MODAL DETALHADO -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="modalHeader">
+                <h2 id="modalTitulo"></h2>
+                <span class="modal-categoria" id="modalCategoria"></span>
+                <button class="modal-close" onclick="fecharModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo do modal será inserido via JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desenvolvido por Sabrina - Exposição de Tecnologias 2024 Referência</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
